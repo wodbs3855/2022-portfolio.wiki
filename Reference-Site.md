@@ -2,3 +2,13 @@
 
 * [Git과 안드로이드를 이용한 Github에 파일올리기](https://velog.io/@jinny_0422/Github%EC%97%90-%EC%86%8C%EC%8A%A4-%EC%97%85%EB%A1%9C%EB%93%9C%ED%95%98%EA%B8%B0)
 * [Git Bash로 Github에 파일 올리기](https://velog.io/@flight3746/Git-Bash%EB%A1%9C-%ED%8C%8C%EC%9D%BC-%EC%98%AC%EB%A6%AC%EA%B8%B0)
+
+* [이모지 관련 사이트](https://www.webfx.com/tools/emoji-cheat-sheet/)
+
+* [README파일 꾸미기](https://yermi.tistory.com/entry/%EA%BF%80%ED%8C%81-Github-Readme-%EC%98%88%EC%81%98%EA%B2%8C-%EA%BE%B8%EB%AF%B8%EA%B8%B0-Readme-Header-Badge-Widget-%EB%93%B1)
+
+* [logo및 색상 사이트](https://simpleicons.org/)
+
+* [깃허브 이슈, 라벨, 마일스톤 사용법](https://hbase.tistory.com/211)
+
+* [깃허브 projects 사용법](https://devlog-wjdrbs96.tistory.com/227)
