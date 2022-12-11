@@ -16,3 +16,7 @@
 * [JSON관련 사이트](https://www.oracle.com/kr/database/what-is-json/)
 
 * [ListAdapter관련 사이트](https://itknowledgeshare.tistory.com/entry/%EB%A6%AC%EC%8A%A4%ED%8A%B8%EB%B7%B0%EC%99%80-%EC%96%B4%EB%8C%91%ED%84%B0-ListView-Adapter)
+
+* [파이어베이스에서 데이터 가져오기](https://fjdkslvn.tistory.com/17)
+
+
